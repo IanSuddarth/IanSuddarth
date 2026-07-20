@@ -1,4 +1,4 @@
-# 👋 Hi, I'm learning Python!
+# 👋 Hi, I'm Ian!
 
 I'm heading into 9th grade and just starting my coding journey with **Python**. This repository is where I'll be practicing, experimenting, and tracking my progress as I learn.
 
